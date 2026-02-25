@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#060608"/>
+
+  <!-- Orbital ring (behind heart) -->
+  <ellipse cx="32" cy="36" rx="26" ry="7"
+    fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2"
+    stroke-dasharray="42 24"
+    stroke-dashoffset="0"/>
+
+  <!-- Heart -->
+  <path d="M32 48
+    C20 40 10 32 10 22
+    C10 15 16 10 22 10
+    C26 10 30 12 32 16
+    C34 12 38 10 42 10
+    C48 10 54 15 54 22
+    C54 32 44 40 32 48Z"
+    fill="#f4a7c0"
+    filter="url(#glow)"/>
+
+  <!-- Sparkle top-left -->
+  <g transform="translate(14,13)" fill="#ffd6e7" opacity="0.9">
+    <rect x="-0.7" y="-5" width="1.4" height="10" rx="0.7"/>
+    <rect x="-5" y="-0.7" width="10" height="1.4" rx="0.7"/>
+  </g>
+
+  <!-- Sparkle top-right -->
+  <g transform="translate(50,11) scale(0.7)" fill="#ffd6e7" opacity="0.8">
+    <rect x="-0.7" y="-5" width="1.4" height="10" rx="0.7"/>
+    <rect x="-5" y="-0.7" width="10" height="1.4" rx="0.7"/>
+  </g>
+
+  <!-- Sparkle bottom-right -->
+  <g transform="translate(53,42) scale(0.55)" fill="#ffd6e7" opacity="0.7">
+    <rect x="-0.7" y="-5" width="1.4" height="10" rx="0.7"/>
+    <rect x="-5" y="-0.7" width="10" height="1.4" rx="0.7"/>
+  </g>
+
+  <!-- Center shine on heart -->
+  <circle cx="29" cy="24" r="3.5" fill="rgba(255,255,255,0.35)" />
+
+  <!-- Orbital ring (front arc) -->
+  <ellipse cx="32" cy="36" rx="26" ry="7"
+    fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2"
+    stroke-dasharray="20 46"
+    stroke-dashoffset="20"/>
+
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+</svg>
